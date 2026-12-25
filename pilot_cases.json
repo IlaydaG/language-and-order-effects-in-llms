@@ -1,0 +1,422 @@
+[
+  {
+    "id": "pilot_01",
+    "relations": [
+      {
+        "entity": "Ece",
+        "direction": "north",
+        "reference": "Ayşe"
+      },
+      {
+        "entity": "Can",
+        "direction": "east",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Ali",
+        "direction": "south",
+        "reference": "Can"
+      },
+      {
+        "entity": "Mert",
+        "direction": "east",
+        "reference": "Ali"
+      }
+    ],
+    "question": {
+      "entity": "Mert",
+      "reference": "Ayşe"
+    },
+    "answer_tr": "doğu",
+    "answer_en": "east",
+    "shuffled_order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "prompts": {
+      "tr_ordered": "Ece, Ayşe'nin bir kare kuzeyindedir. Can, Ece'nin bir kare doğusundadır. Ali, Can'ın bir kare güneyindedir. Mert, Ali'nin bir kare doğusundadır. Mert, Ayşe'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Ece is one square north of Ayşe. Can is one square east of Ece. Ali is one square south of Can. Mert is one square east of Ali. In which direction is Mert from Ayşe? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ali, Can'ın bir kare güneyindedir. Mert, Ali'nin bir kare doğusundadır. Can, Ece'nin bir kare doğusundadır. Ece, Ayşe'nin bir kare kuzeyindedir. Mert, Ayşe'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_02",
+    "relations": [
+      {
+        "entity": "Mert",
+        "direction": "west",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "south",
+        "reference": "Mert"
+      },
+      {
+        "entity": "Can",
+        "direction": "west",
+        "reference": "Ayşe"
+      },
+      {
+        "entity": "Ece",
+        "direction": "north",
+        "reference": "Can"
+      }
+    ],
+    "question": {
+      "entity": "Ece",
+      "reference": "Ali"
+    },
+    "answer_tr": "batı",
+    "answer_en": "west",
+    "shuffled_order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "prompts": {
+      "tr_ordered": "Mert, Ali'nin bir kare batısındadır. Ayşe, Mert'in bir kare güneyindedir. Can, Ayşe'nin bir kare batısındadır. Ece, Can'ın bir kare kuzeyindedir. Ece, Ali'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Mert is one square west of Ali. Ayşe is one square south of Mert. Can is one square west of Ayşe. Ece is one square north of Can. In which direction is Ece from Ali? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Can, Ayşe'nin bir kare batısındadır. Ece, Can'ın bir kare kuzeyindedir. Mert, Ali'nin bir kare batısındadır. Ayşe, Mert'in bir kare güneyindedir. Ece, Ali'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_03",
+    "relations": [
+      {
+        "entity": "Ali",
+        "direction": "north",
+        "reference": "Mert"
+      },
+      {
+        "entity": "Ece",
+        "direction": "north",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Can",
+        "direction": "east",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "south",
+        "reference": "Can"
+      }
+    ],
+    "question": {
+      "entity": "Ayşe",
+      "reference": "Mert"
+    },
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast",
+    "shuffled_order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "prompts": {
+      "tr_ordered": "Ali, Mert'in bir kare kuzeyindedir. Ece, Ali'nin bir kare kuzeyindedir. Can, Ece'nin bir kare doğusundadır. Ayşe, Can'ın bir kare güneyindedir. Ayşe, Mert'e göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Ali is one square north of Mert. Ece is one square north of Ali. Can is one square east of Ece. Ayşe is one square south of Can. In which direction is Ayşe from Mert? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ece, Ali'nin bir kare kuzeyindedir. Can, Ece'nin bir kare doğusundadır. Ayşe, Can'ın bir kare güneyindedir. Ali, Mert'in bir kare kuzeyindedir. Ayşe, Mert'e göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_04",
+    "relations": [
+      {
+        "entity": "Ece",
+        "direction": "south",
+        "reference": "Can"
+      },
+      {
+        "entity": "Ali",
+        "direction": "west",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Mert",
+        "direction": "north",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "north",
+        "reference": "Mert"
+      }
+    ],
+    "question": {
+      "entity": "Ayşe",
+      "reference": "Can"
+    },
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest",
+    "shuffled_order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "prompts": {
+      "tr_ordered": "Ece, Can'ın bir kare güneyindedir. Ali, Ece'nin bir kare batısındadır. Mert, Ali'nin bir kare kuzeyindedir. Ayşe, Mert'in bir kare kuzeyindedir. Ayşe, Can'a göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Ece is one square south of Can. Ali is one square west of Ece. Mert is one square north of Ali. Ayşe is one square north of Mert. In which direction is Ayşe from Can? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ayşe, Mert'in bir kare kuzeyindedir. Mert, Ali'nin bir kare kuzeyindedir. Ece, Can'ın bir kare güneyindedir. Ali, Ece'nin bir kare batısındadır. Ayşe, Can'a göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_05",
+    "relations": [
+      {
+        "entity": "Mert",
+        "direction": "south",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Can",
+        "direction": "south",
+        "reference": "Mert"
+      },
+      {
+        "entity": "Ece",
+        "direction": "east",
+        "reference": "Can"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "east",
+        "reference": "Ece"
+      }
+    ],
+    "question": {
+      "entity": "Ayşe",
+      "reference": "Ali"
+    },
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast",
+    "shuffled_order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "prompts": {
+      "tr_ordered": "Mert, Ali'nin bir kare güneyindedir. Can, Mert'in bir kare güneyindedir. Ece, Can'ın bir kare doğusundadır. Ayşe, Ece'nin bir kare doğusundadır. Ayşe, Ali'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Mert is one square south of Ali. Can is one square south of Mert. Ece is one square east of Can. Ayşe is one square east of Ece. In which direction is Ayşe from Ali? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Mert, Ali'nin bir kare güneyindedir. Ayşe, Ece'nin bir kare doğusundadır. Can, Mert'in bir kare güneyindedir. Ece, Can'ın bir kare doğusundadır. Ayşe, Ali'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_06",
+    "relations": [
+      {
+        "entity": "Ayşe",
+        "direction": "west",
+        "reference": "Can"
+      },
+      {
+        "entity": "Ali",
+        "direction": "south",
+        "reference": "Ayşe"
+      },
+      {
+        "entity": "Mert",
+        "direction": "south",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Ece",
+        "direction": "west",
+        "reference": "Mert"
+      }
+    ],
+    "question": {
+      "entity": "Ece",
+      "reference": "Can"
+    },
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest",
+    "shuffled_order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "prompts": {
+      "tr_ordered": "Ayşe, Can'ın bir kare batısındadır. Ali, Ayşe'nin bir kare güneyindedir. Mert, Ali'nin bir kare güneyindedir. Ece, Mert'in bir kare batısındadır. Ece, Can'a göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Ayşe is one square west of Can. Ali is one square south of Ayşe. Mert is one square south of Ali. Ece is one square west of Mert. In which direction is Ece from Can? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ayşe, Can'ın bir kare batısındadır. Ali, Ayşe'nin bir kare güneyindedir. Ece, Mert'in bir kare batısındadır. Mert, Ali'nin bir kare güneyindedir. Ece, Can'a göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_07",
+    "relations": [
+      {
+        "entity": "Can",
+        "direction": "east",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Mert",
+        "direction": "east",
+        "reference": "Can"
+      },
+      {
+        "entity": "Ali",
+        "direction": "north",
+        "reference": "Mert"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "north",
+        "reference": "Ali"
+      }
+    ],
+    "question": {
+      "entity": "Ayşe",
+      "reference": "Ece"
+    },
+    "answer_tr": "kuzeydoğu",
+    "answer_en": "northeast",
+    "shuffled_order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "prompts": {
+      "tr_ordered": "Can, Ece'nin bir kare doğusundadır. Mert, Can'ın bir kare doğusundadır. Ali, Mert'in bir kare kuzeyindedir. Ayşe, Ali'nin bir kare kuzeyindedir. Ayşe, Ece'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Can is one square east of Ece. Mert is one square east of Can. Ali is one square north of Mert. Ayşe is one square north of Ali. In which direction is Ayşe from Ece? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ali, Mert'in bir kare kuzeyindedir. Mert, Can'ın bir kare doğusundadır. Can, Ece'nin bir kare doğusundadır. Ayşe, Ali'nin bir kare kuzeyindedir. Ayşe, Ece'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_08",
+    "relations": [
+      {
+        "entity": "Mert",
+        "direction": "north",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Ali",
+        "direction": "north",
+        "reference": "Mert"
+      },
+      {
+        "entity": "Can",
+        "direction": "west",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "south",
+        "reference": "Can"
+      }
+    ],
+    "question": {
+      "entity": "Ayşe",
+      "reference": "Ece"
+    },
+    "answer_tr": "kuzeybatı",
+    "answer_en": "northwest",
+    "shuffled_order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "prompts": {
+      "tr_ordered": "Mert, Ece'nin bir kare kuzeyindedir. Ali, Mert'in bir kare kuzeyindedir. Can, Ali'nin bir kare batısındadır. Ayşe, Can'ın bir kare güneyindedir. Ayşe, Ece'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Mert is one square north of Ece. Ali is one square north of Mert. Can is one square west of Ali. Ayşe is one square south of Can. In which direction is Ayşe from Ece? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Mert, Ece'nin bir kare kuzeyindedir. Ali, Mert'in bir kare kuzeyindedir. Ayşe, Can'ın bir kare güneyindedir. Can, Ali'nin bir kare batısındadır. Ayşe, Ece'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_09",
+    "relations": [
+      {
+        "entity": "Mert",
+        "direction": "west",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Ali",
+        "direction": "south",
+        "reference": "Mert"
+      },
+      {
+        "entity": "Can",
+        "direction": "east",
+        "reference": "Ali"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "east",
+        "reference": "Can"
+      }
+    ],
+    "question": {
+      "entity": "Ayşe",
+      "reference": "Ece"
+    },
+    "answer_tr": "güneydoğu",
+    "answer_en": "southeast",
+    "shuffled_order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "prompts": {
+      "tr_ordered": "Mert, Ece'nin bir kare batısındadır. Ali, Mert'in bir kare güneyindedir. Can, Ali'nin bir kare doğusundadır. Ayşe, Can'ın bir kare doğusundadır. Ayşe, Ece'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Mert is one square west of Ece. Ali is one square south of Mert. Can is one square east of Ali. Ayşe is one square east of Can. In which direction is Ayşe from Ece? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ali, Mert'in bir kare güneyindedir. Mert, Ece'nin bir kare batısındadır. Can, Ali'nin bir kare doğusundadır. Ayşe, Can'ın bir kare doğusundadır. Ayşe, Ece'ye göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  },
+  {
+    "id": "pilot_10",
+    "relations": [
+      {
+        "entity": "Ece",
+        "direction": "south",
+        "reference": "Can"
+      },
+      {
+        "entity": "Ayşe",
+        "direction": "south",
+        "reference": "Ece"
+      },
+      {
+        "entity": "Mert",
+        "direction": "west",
+        "reference": "Ayşe"
+      },
+      {
+        "entity": "Ali",
+        "direction": "north",
+        "reference": "Mert"
+      }
+    ],
+    "question": {
+      "entity": "Ali",
+      "reference": "Can"
+    },
+    "answer_tr": "güneybatı",
+    "answer_en": "southwest",
+    "shuffled_order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "prompts": {
+      "tr_ordered": "Ece, Can'ın bir kare güneyindedir. Ayşe, Ece'nin bir kare güneyindedir. Mert, Ayşe'nin bir kare batısındadır. Ali, Mert'in bir kare kuzeyindedir. Ali, Can'a göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz.",
+      "en_ordered": "Ece is one square south of Can. Ayşe is one square south of Ece. Mert is one square west of Ayşe. Ali is one square north of Mert. In which direction is Ali from Can? Options: north, south, east, west, northeast, northwest, southeast, southwest. Write your answer on the last line as \"ANSWER: direction\".",
+      "tr_shuffled": "Ali, Mert'in bir kare kuzeyindedir. Mert, Ayşe'nin bir kare batısındadır. Ayşe, Ece'nin bir kare güneyindedir. Ece, Can'ın bir kare güneyindedir. Ali, Can'a göre hangi yöndedir? Seçenekler: kuzey, güney, doğu, batı, kuzeydoğu, kuzeybatı, güneydoğu, güneybatı. Cevabını son satırda \"CEVAP: yön\" biçiminde yaz."
+    }
+  }
+]
