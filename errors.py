@@ -40,7 +40,8 @@ def find_errors(answers, cases):
             prompt = next(c["prompts"][a["condition"]] for c in cases if c["id"] == a["case_id"])
             errors.append({"model": a["model"], "condition": a["condition"],
                            "case_id": a["case_id"], "gold": row["gold"], "label": row["label"],
-                           "error_type": kind, "prompt": prompt, "answer": a["answer"], "note": ""})
+                           "error_type": kind, "prompt": prompt,
+                           "solution": a.get("solution", ""), "answer": a["answer"], "note": ""})
     return errors
 
 
@@ -67,7 +68,7 @@ def main():
     errors = find_errors(answers, cases)
     with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["model", "condition", "case_id", "gold", "label",
-                                          "error_type", "prompt", "answer", "note"])
+                                          "error_type", "prompt", "solution", "answer", "note"])
         w.writeheader()
         w.writerows(errors)
     text = summary(errors)

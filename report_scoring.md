@@ -4,6 +4,12 @@
 
 ## Puanlama yöntemi
 
+Her soru iki adımda sorulur. Model önce soruyu çözer, sonra aynı sohbette yalnızca son cevabını
+`CEVAP: yön` (İngilizcede `ANSWER: direction`) biçiminde yazar. Yalnızca ikinci adımın cevabı
+puanlanır; çözüm de ham dosyada `solution` alanında saklanır. İkinci adım pilotta eklendi, çünkü
+Trendyol tek adımda 30 cevabın 28'inde istenen biçime uymadı. Pilot denemeleri:
+[pilot_trials](pilot_trials/README.md).
+
 Cevaplar `score.py` ile otomatik puanlanır. Cevaptaki son `CEVAP:` (İngilizcede `ANSWER:`) satırı
 alınır; boşluklar, büyük-küçük harf farkı, baştaki ve sondaki noktalama giderilir. Türkçe I/ı ve
 İ/i harfleri ayrıca dönüştürülür. Kalan metin doğru etiketle birebir karşılaştırılır. Satır yoksa
